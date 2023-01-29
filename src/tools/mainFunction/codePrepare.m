@@ -24,4 +24,3 @@ clc
 % configure the current path to allow function call.
 addpath(genpath('./data'));
 addpath(genpath('./src'));
-rmpath(genpath('./src/scripts/'));
