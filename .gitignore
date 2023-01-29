@@ -10,6 +10,7 @@ MEXisNullspaceReachable_mex*
 MEXdexteritySection_mex*
 MEXnullspaceFixedReverse_mex*
 MEXjointBoundDistance_mex*
+*.mex???
 
 # data output
 data/savedRobotMaps/
