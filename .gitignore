@@ -1,0 +1,21 @@
+# auto sync configuration
+sync.ffs_db
+
+# code generation files
+/codegen/*
+/data/codegenBackup/*
+MEXik_mex*
+MEXgik_mex*
+MEXnullspaceFixed_mex*
+MEXsolutionFlagCheck_mex*
+MEXsolutionFlagCheck22b_mex*
+MEXisNullspaceReachable_mex*
+MEXdexteritySection_mex*
+MEXnullspaceFixedReverse_mex*
+MEXjointBoundDistance_mex*
+
+# data output
+data/savedRobotMaps/
+
+# log files
+/log/*
