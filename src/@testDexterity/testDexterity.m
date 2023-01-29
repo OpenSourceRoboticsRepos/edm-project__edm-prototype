@@ -7,7 +7,7 @@ classdef testDexterity  < handle
     end 
     % end of immutable attributes
     
-    properties %(SetAccess=private)
+    properties (SetAccess=private)
         generateMapHandle(1,1) generateMap
 
         mark(1,:) cell {mustBeValidMarksNullPrepare} = {}
@@ -41,8 +41,8 @@ classdef testDexterity  < handle
             mustNoRepeatGroup(obj,callMarkIn,{'assignMode','assignSection','assignAdjacent'});
 
             % allow only call {'pointImport','pointCalculate'} after {'assignMode'} and {'assignSection'}
-            mustInSequence(obj,callMarkIn,{'pointImport','pointCalculate','pointBatchImportFD','pointBatchImportFD'},{'assignMode'});
-            mustInSequence(obj,callMarkIn,{'pointImport','pointCalculate','pointBatchImportFD','pointBatchImportFD'},{'assignSection'});
+            mustInSequence(obj,callMarkIn,{'pointImport','pointCalculate','pointBatchImportFD','pointBatchImportFDSign'},{'assignMode'});
+            mustInSequence(obj,callMarkIn,{'pointImport','pointCalculate','pointBatchImportFD','pointBatchImportFDSign'},{'assignSection'});
 
             % allow only call {'gikMotion'} after {'assignAdjacent'} 
             mustInSequence(obj,callMarkIn,{'gikMotion'},{'assignAdjacent'});
@@ -84,7 +84,7 @@ classdef testDexterity  < handle
                 metaListReturn = obj.marginalUpdateData(dataListIn);    % function for marginal Update of some Data
                 metaListIn = combineStruct(metaListIn,metaListReturn);
             elseif isequal(markIn,'deleteData') || isequal(markIn,'removeRepeatFlip') || ...
-                isequal(markIn,'pointBatchImportFD') || isequal(markIn,'dexterityStatistics')
+                isequal(markIn,'pointBatchImportFD') || isequal(markIn,'dexterityStatistics') || isequal(markIn,'pointBatchImportFDSign')
                 obj.dataList = mergeUpdateStruct(obj.dataList,dataListIn);
             else
                 obj.dataList = combineStruct(obj.dataList,dataListIn);
@@ -241,6 +241,7 @@ classdef testDexterity  < handle
         % Functional method, remove a repeated flipped solution
 
         pointBatchImportFD(obj,iLocalPositionIn,iLocalRotationIn,iGlobalPositionIn,sortList)
+        pointBatchImportFDSign(obj) 
         % Functional method, import point from Flipped Dexterity
 
         iSectionNumberList = decideSection(obj,iLocalPositionIn,iLocalRotationIn,iGlobalPositioIn,iFlipSolutionIn,options)
@@ -256,7 +257,7 @@ end
 function mustBeValidMarks(marksIn)
 % Check for Valid input as mark.
     mustBeMember(marksIn,{'assignMode','assignAdjacent','assignSection', ...
-                          'pointImport','pointCalculate','pointImportFD', 'deleteData', 'pointBatchImportFD', ...
+                          'pointImport','pointCalculate','pointImportFD', 'deleteData', 'pointBatchImportFD','pointBatchImportFDSign', ...
                           'nullspaceMotion','nullspaceMotionSinglePoint','gikMotion','gikDirection', ...
                           'eeRotation', 'removeRepeatFlip', ...
                           'dexterityStatistics'})
@@ -265,7 +266,7 @@ end
 function mustBeValidMarksNullPrepare(marksIn)
 % Check for Valid input as mark. Allow null and prepare.
     mustBeMember(marksIn,{'null','prepared','assignMode','assignAdjacent','assignSection', ...
-                          'pointImport','pointCalculate','pointImportFD', 'deleteData', 'pointBatchImportFD',...
+                          'pointImport','pointCalculate','pointImportFD', 'deleteData', 'pointBatchImportFD','pointBatchImportFDSign',...
                           'nullspaceMotion','nullspaceMotionSinglePoint','gikMotion','gikDirection',...
                           'eeRotation', 'removeRepeatFlip',...
                           'dexterityStatistics'})
