@@ -1,4 +1,4 @@
-# Matlab Reachability
+# Matlab Enhanced Dexterity Map (EDM)
 
 ## Desciption
 
@@ -33,24 +33,25 @@ The files in `./data/exampleRobotMaps/` are MAT files with class that contains m
 
 `(robotModel)_reachabilityTest_flippedDexterityTest_dexterityTest_(timestamp)`: <br> The class that contains reachability map, Unsorted Flipped Dexterity Map (UFDM, called flipped Dexterity in the repo) and Enhanced Dexterity Map (EDM, called Dexterity Map in this repo). Discretization happens only in x-z slice.
 
-`kukaIiwa14_default_EDM(full)`: <br> a (quasi) 3D EDM map for kuka iiwa 14. Generated with multiple x-y slices. Due to the 
+`kukaIiwa14_default_EDM(full)`: <br> a (quasi) 3D EDM map for kuka iiwa 14. Generated with multiple x-y slices. 
 > Caution: need enough memory to load this data, who is more that 2G.
 
 > **GUI available**:
-> `panelTestReachability(robotMapsClass)`: inspect each value in the reachability Map.
-> `panelTestReachabilitySliced(robotMapsClass)`: view the reachability map in different slices.
-> `panelTestFlippedDexterity(robotMapsClass)`: inspect each value in UFDM.
-> `panelTestDexterity(robotMapsClass)`: inspect each value in EDM.
-> `panelTestDexteritySliced(robotMapsClass)`: view the reachability map in different slices.
+> - `panelTestReachability(robotMapsClass)`: inspect each value in the reachability Map.
+> - `panelTestReachabilitySliced(robotMapsClass)`: view the reachability map in different slices.
+> - `panelTestFlippedDexterity(robotMapsClass)`: inspect each value in UFDM.
+> - `panelTestDexterity(robotMapsClass)`: inspect each value in EDM.
+> - `panelTestDexteritySliced(robotMapsClass)`: view the reachability map in different slices.
 
 > There are some minor bugs in GUI. Do not open two panels at the same time. For most cases, close the robot figure and update the control panel once, the robot figure will appear again with correct display.
 
 **Script available**
 > please check files in 
-> `./scripts/reachabilityTest`
-> `./scripts/flipDexterityTest`
-> `./scripts/dexterityTest`
-> `./scripts/EDMThesisPlot`
+> - `./scripts/reachabilityTest`
+> - `./scripts/flipDexterityTest`
+> - `./scripts/dexterityTest`
+> - `./scripts/EDMThesisPlot`
+>
 > some of them are useful
 
 ### Application
