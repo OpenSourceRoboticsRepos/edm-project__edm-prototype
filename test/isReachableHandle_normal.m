@@ -1,0 +1,1 @@
+isNullspaceReachable(robotParameters,configSol1,configSol2)

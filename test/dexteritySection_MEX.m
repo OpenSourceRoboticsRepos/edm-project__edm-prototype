@@ -1,0 +1,1 @@
+[angle,sectionNumber] = dexteritySectionMEX(sectionHandle,configSol,nSection);

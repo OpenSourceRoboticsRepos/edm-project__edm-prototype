@@ -1,0 +1,1 @@
+jointDist = jointBoundDistance(robotColumn,configSol);

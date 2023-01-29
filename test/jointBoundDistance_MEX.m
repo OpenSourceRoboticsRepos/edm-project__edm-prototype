@@ -1,0 +1,1 @@
+jointDist = jointBoundDistanceMEX(jointBoundHandle,configSol);

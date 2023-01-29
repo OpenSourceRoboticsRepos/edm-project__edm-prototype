@@ -1,0 +1,1 @@
+[angle,sectionNumber] = dexteritySection(robotParameters,configSol,nSection);

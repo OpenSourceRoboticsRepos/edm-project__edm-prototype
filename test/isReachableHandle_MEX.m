@@ -1,0 +1,1 @@
+isReachableHandle(configSol1,configSol2)
