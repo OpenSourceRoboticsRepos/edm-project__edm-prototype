@@ -1,6 +1,3 @@
-# auto sync configuration
-sync.ffs_db
-
 # code generation files
 /codegen/*
 /data/codegenBackup/*
