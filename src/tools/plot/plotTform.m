@@ -10,7 +10,7 @@ function plotTform(tformIn,scale)
     transVec=tformIn(1:3,4);
 %     stemWidth = 0.0002;
 %     stemWidth = scale/40;
-    stemWidth = scale/80;
+    stemWidth = scale/40;
 
     % draw the 3 axis of graph
     hold on
