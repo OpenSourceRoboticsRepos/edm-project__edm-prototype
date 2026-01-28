@@ -21,7 +21,7 @@ robotMapsClass.finalize('assignRobot');
 
 %% grid generation
 robotMapsClass.initialize('generateGrid');
-robotMapsClass.generateGridSlot.cartesian2(1.2,0.025);
+robotMapsClass.generateGridSlot.cartesian3(1.2,0.025);
 robotMapsClass.finalize('generateGrid');
 
 %% filter Grid

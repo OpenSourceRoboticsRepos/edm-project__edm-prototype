@@ -17,3 +17,6 @@ data/savedRobotMaps/
 
 # log files
 /log/*
+
+# video output
+*.mp4

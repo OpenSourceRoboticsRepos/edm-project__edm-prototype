@@ -6,7 +6,7 @@ function plotRobotWithColor(ax,robotColumn,robotName,config,color)
         case 'kukaIiwa14'
             frameName = robotColumn.BodyNames(2:8)+"_mesh";
         case 'frankaEmikaPanda'
-            frameName = robotColumn.BodyNames(1:7)+"_mesh";
+            frameName = robotColumn.BodyNames([1:7,9:11])+"_mesh";
         otherwise
     end
 

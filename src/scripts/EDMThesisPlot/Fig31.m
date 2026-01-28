@@ -8,7 +8,7 @@ function fm = Fig31(robotMapsClass,direction,rotation,position,section)
     % prepare the target
     fm = figure(11);
     set(fm,'Position',[100,158,1100,570])
-    setRenderer(fm);
+%     setRenderer(fm);
 %     axm1 = subplot(2,2,1,'parent',fm);
 %     axm2 = subplot(2,2,2,'parent',fm);
 %     axm3 = subplot(2,2,3,'parent',fm);

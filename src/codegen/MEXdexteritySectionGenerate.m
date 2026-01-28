@@ -1,5 +1,5 @@
 function sectionHandle = MEXdexteritySectionGenerate(robotParameters,options)
-%MEXdexteritySectionGenerate generate the MEXdexteritySection MEX function
+% MEXdexteritySectionGenerate generate the MEXdexteritySection MEX function
 %  - check if the backup is the same
 %  - generate the code
 %  - backup the time
